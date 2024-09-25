@@ -1,1 +1,1 @@
-### Thanks for playing!
+### Thank you for playing!
