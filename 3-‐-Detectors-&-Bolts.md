@@ -13,6 +13,7 @@
 - Compass
 - Crystal
 - Stone Blood
+
 **Tier 2 - 'Bear' can locate lower tiers and also**
 - Meat Chunk
 - Oasis
@@ -22,6 +23,7 @@
 - Gold Fish
 - Fireball
 - Steering Wheel
+
 **Tier 3 - 'Velas' can locate lower tiers and also**
 - Snowflake
 - Moonlight
@@ -30,4 +32,5 @@
 - Night Star
 - Film
 - Jelly Fish
+
 **Tier 4 - 'Svarog' can locate all artifacts including special hidden artifacts not listed above**
